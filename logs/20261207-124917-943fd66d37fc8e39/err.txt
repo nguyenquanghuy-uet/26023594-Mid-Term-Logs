@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-e408yype\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-yjbgxru2\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-mj1u8y15\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-g6dxhz3u\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-2ti2t7wi\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-obivlrde\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-cc3gfd44\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-e9z5hofb\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #9 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-c4d9lfz3\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
