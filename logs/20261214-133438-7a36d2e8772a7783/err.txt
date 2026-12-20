@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-eqqpdclw\main.py", line 6
+    if x in dsach2: and x not in daco:
+                    ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-wscudme3\main.py", line 6
+    if x in dsach2: and x not in daco:
+                    ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_059_tes\main.py", line 6
+    if x in dsach2: and x not in daco:
+                    ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-mloelzse\main.py", line 6
+    if x in dsach2: and x not in daco:
+                    ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-816uxx16\main.py", line 6
+    if x in dsach2: and x not in daco:
+                    ^^^
+SyntaxError: invalid syntax

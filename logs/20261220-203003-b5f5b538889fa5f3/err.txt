@@ -1,0 +1,75 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-pql08mtp\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-891old8z\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 10'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-j0g8y_jw\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 100'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_hpslwez\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 6 7 8 9 100 500'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rp1ljlr8\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 10'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_c0c1p33\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-4m8wc288\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 10'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-lwb45n26\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 100'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-xhy9jgp1\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 6 7 8 9 100 500'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-3xqy1p4o\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 10'
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-tgomrrvf\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8'
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-f_2438wg\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 10'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-7o0iorrx\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 100'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-8lfw57em\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 6 7 8 9 100 500'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-2nvr6ta5\main.py", line 11, in <module>
+    n = int(input().strip())
+ValueError: invalid literal for int() with base 10: '1 2 3 4 5 6 7 8 9 10'

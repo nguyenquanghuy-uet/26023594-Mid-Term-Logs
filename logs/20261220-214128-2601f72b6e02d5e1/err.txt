@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-5_y3vayx\main.py", line 2
+    left = 1, right = len(arr) - 1
+    ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-1e2_kitd\main.py", line 2
+    left = 1, right = len(arr) - 1
+    ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-dqw6oohm\main.py", line 2
+    left = 1, right = len(arr) - 1
+    ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-42piy68s\main.py", line 2
+    left = 1, right = len(arr) - 1
+    ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-7isogion\main.py", line 2
+    left = 1, right = len(arr) - 1
+    ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

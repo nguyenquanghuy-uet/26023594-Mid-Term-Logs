@@ -4,3 +4,45 @@ Traceback (most recent call last):
     dsach2 = list(map(int, input().split()))
                            ~~~~~^^
 EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-oyxwhiys\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-pqjbz8t2\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-d8wnhbt6\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-48v7fane\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-chnoy4e5\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-dk7fkfzx\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
+=== #40 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-mppumrj1\main.py", line 2, in <module>
+    dsach2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
