@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-8rkmmmwr\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-8rkmmmwr\main.py", line 6, in bubble_sort
+    return a[j], a[j+1]
+           ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bqcfsv86\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bqcfsv86\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-a85gxg6g\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-a85gxg6g\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-defk6x38\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-defk6x38\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bhdirgu3\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bhdirgu3\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-43a_b3av\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-43a_b3av\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-5j3f7rwl\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-5j3f7rwl\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-5ow5lb1w\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-5ow5lb1w\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-c16t99q3\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-c16t99q3\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-kdc9ssne\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-kdc9ssne\main.py", line 4, in bubble_sort
+    if a[j] > a[j+1]:
+       ^
+NameError: name 'a' is not defined

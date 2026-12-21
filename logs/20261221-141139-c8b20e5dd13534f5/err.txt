@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-hqqyx3sn\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-oqiuhqce\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_idc6pho\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-hdlha0xx\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-kum8fcky\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-be_60sc9\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-xa5z6vjh\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-pz7ul7m_\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rbh0gewt\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_m7_ctht\main.py", line 7, in <module>
+    arr = list(map(int,input().split))
+               ~~~^^^^^^^^^^^^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable

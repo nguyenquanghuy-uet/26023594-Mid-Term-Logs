@@ -1,0 +1,30 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rdz9hmvp\main.py", line 3, in <module>
+    while len(str(n[i])) != 1:
+                  ~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-ezuq_n65\main.py", line 3, in <module>
+    while len(str(n[i])) != 1:
+                  ~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rproeq38\main.py", line 3, in <module>
+    while len(str(n[i])) != 1:
+                  ~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-up3bnouo\main.py", line 3, in <module>
+    while len(str(n[i])) != 1:
+                  ~^^^
+IndexError: list index out of range
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-00kj94yo\main.py", line 3, in <module>
+    while len(str(n[i])) != 1:
+                  ~^^^
+IndexError: list index out of range

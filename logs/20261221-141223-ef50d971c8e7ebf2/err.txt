@@ -1,0 +1,9 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-9urolbkp\main.py", line 8, in <module>
+    print(bubble_sort(arr))
+          ~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-9urolbkp\main.py", line 6, in bubble_sort
+    return arr[j], arr[j+1]
+               ^
+UnboundLocalError: cannot access local variable 'j' where it is not associated with a value

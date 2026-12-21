@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-3b36woau\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-55zxes6v\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-znpsci68\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-48rs09zd\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-cr_0i0b3\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-s3ojlm6b\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bkdvg3lg\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-73yg3n37\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-aqqdrjeu\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-jp7nd0pi\main.py", line 1
+    arr = list(map(int,input().split())
+              ^
+SyntaxError: '(' was never closed

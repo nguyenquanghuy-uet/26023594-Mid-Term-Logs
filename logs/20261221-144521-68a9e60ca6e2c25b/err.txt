@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-j3st7mx8\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-1tlae0_u\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-ic4uz5jq\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rnaixkxs\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-3i6jlr7a\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_mbq_237\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-9_ljoup7\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-b3yrfot0\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-wewdumit\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-47nz27zk\main.py", line 6
+    if n[i] > n[i+1]:
+IndentationError: unexpected indent

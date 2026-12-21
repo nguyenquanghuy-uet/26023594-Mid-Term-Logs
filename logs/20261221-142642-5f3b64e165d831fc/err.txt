@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rwerdrmb\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_88yzrbt\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-nid1_uf6\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-l2aanpsw\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-txlnjgq2\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-892o_voq\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-yn5f7pgd\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-296o92cb\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-mt3x6ssw\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-t0_m60m6\main.py", line 2, in <module>
+    while len(n[i]) != 1:
+                ^
+NameError: name 'i' is not defined. Did you mean: 'id'?

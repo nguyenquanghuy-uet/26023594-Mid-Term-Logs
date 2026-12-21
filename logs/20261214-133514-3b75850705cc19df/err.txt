@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\ROG\AppData\Local\Temp\py-run-7o7nk8ew\main.py", line 2, in <module>
-    dsach2 = list(map(int, input().split()))
-                           ~~~~~^^
-EOFError: EOF when reading a line

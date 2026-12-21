@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-kb1hx8q6\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-g_m6bt27\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-xz5m0hbp\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-qhb9s0vj\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-5of0tkjb\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-k4e7p4ef\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rilk56fa\main.py", line 15, in <module>
+    a, b = input().split()
+           ~~~~~^^
+EOFError: EOF when reading a line

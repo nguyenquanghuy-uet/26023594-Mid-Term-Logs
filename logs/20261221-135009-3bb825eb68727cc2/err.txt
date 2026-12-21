@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-60fwumz_\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-4ztbkqee\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-m4ebydm7\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-lgb3xz61\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-wgdqgsuu\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-jp2w0bxy\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-7se9v1bp\main.py", line 6
+    else  
+          ^
+SyntaxError: expected ':'

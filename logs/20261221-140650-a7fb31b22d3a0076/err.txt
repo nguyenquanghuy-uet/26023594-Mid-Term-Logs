@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-z9zqncbb\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-z9zqncbb\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-7cwvgwzc\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-7cwvgwzc\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-g56b578i\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-g56b578i\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-4cweogup\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-4cweogup\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-ukc3p6_y\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-ukc3p6_y\main.py", line 3, in classifyNumber
+    for i in range(0, int(n**0.5)):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-p_61ptb_\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-p_61ptb_\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_n51_lsf\main.py", line 13, in <module>
+    print(classifyNumber(n))
+          ~~~~~~~~~~~~~~^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-_n51_lsf\main.py", line 4, in classifyNumber
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero

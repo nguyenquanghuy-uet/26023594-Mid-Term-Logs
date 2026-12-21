@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-un865xa8\main.py", line 7
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-blc1ditn\main.py", line 7
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-tpagro_7\main.py", line 7
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-qs0pvs97\main.py", line 7
+    elif:
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-vbjzw11e\main.py", line 7
+    elif:
+        ^
+SyntaxError: invalid syntax

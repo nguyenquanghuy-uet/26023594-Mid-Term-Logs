@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-c7wo0jqj\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-c7wo0jqj\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rh4ibaa7\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-rh4ibaa7\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-emmw8xm6\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-emmw8xm6\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-epxbrmrj\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-epxbrmrj\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-3etk9h5r\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-3etk9h5r\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bufklhv7\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-bufklhv7\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-ucs0933u\main.py", line 16, in <module>
+    print(is_isomorphic(a,b))
+          ~~~~~~~~~~~~~^^^^^
+  File "C:\Users\ROG\AppData\Local\Temp\py-run-ucs0933u\main.py", line 14, in is_isomorphic
+    return len(a) == len(b) == len(zip(a,b))
+                               ~~~^^^^^^^^^^
+TypeError: object of type 'zip' has no len()
